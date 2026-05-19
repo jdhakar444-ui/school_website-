@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Gallery | Saraswati Institute of Technology</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-blue: #003366;
+            --accent-gold: #FFD700;
+            --deep-red: #8B0000;
+        }
+        body { font-family: 'Roboto', sans-serif; overflow-x: hidden; background-color: #f4f7f6; }
+        .heading-font { font-family: 'Merriweather', serif; }
+        
+        .z-nav { z-index: 9999 !important; }
+
+        /* Gallery Image Hover Effect */
+        .gallery-item {
+            position: relative;
+            overflow: hidden;
+            border-radius: 1rem;
+            cursor: pointer;
+        }
+        .gallery-item img {
+            transition: all 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .gallery-item:hover img {
+            transform: scale(1.1) rotate(2deg);
+        }
+        .gallery-overlay {
+            background: linear-gradient(to top, rgba(0,51,102,0.9), transparent);
+            opacity: 0;
+            transition: all 0.4s ease;
+        }
+        .gallery-item:hover .gallery-overlay {
+            opacity: 1;
+        }
+
+        /* Filter Button Active State */
+        .filter-btn.active {
+            background-color: var(--primary-blue);
+            color: white;
+            border-color: var(--primary-blue);
+        }
+
+        /* News Ticker */
+        .news-ticker { background: #8B0000; color: white; padding: 10px 0; overflow: hidden; }
+        .ticker-text { display: inline-block; white-space: nowrap; animation: ticker 25s linear infinite; }
+        @keyframes ticker { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="bg-gray-100 py-2 border-b border-gray-200 hidden md:block">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center text-[10px] font-black uppercase tracking-widest text-blue-900">
+            <div class="flex gap-8">
+                <span><i class="fas fa-camera-retro text-red-700 mr-2"></i> Capturing Excellence</span>
+                <span><i class="fas fa-map-marker-alt text-red-700 mr-2"></i> Gwalior, MP, India</span>
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-red-700">Virtual Tour</a>
+                <a href="#" class="hover:text-red-700">Event Calendar</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bg-white sticky top-0 z-nav shadow-md">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center py-4">
+            <div class="flex items-center gap-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/2602/2602414.png" alt="Logo" class="h-16 w-16">
+                <div>
+                    <h1 class="heading-font text-2xl md:text-3xl font-bold text-[#003366] leading-none uppercase">Saraswati Institute</h1>
+                    <p class="text-xs tracking-[0.2em] font-bold text-gray-500 mt-1 uppercase">Visualizing Success | Estd. 1990</p>
+                </div>
+            </div>
+            <div class="hidden lg:flex items-center gap-8 font-bold text-gray-700 uppercase text-sm">
+                <a href="index.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">Home</a>
+                <a href="about.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">About Us</a>
+                <a href="departments.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">Departments</a>
+                <a href="placements.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">Placements</a>
+                <a href="gallery.html" class="text-blue-800 border-b-2 border-[#FFD700] pb-1 transition-all">Gallery</a>
+                <button class="bg-[#8B0000] text-white px-6 py-2 rounded shadow-lg hover:bg-red-700 transition-all">Admission 2026</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="news-ticker">
+        <div class="ticker-text font-bold uppercase tracking-widest">
+            *** Glimpses of National Tech-Fest 'AAYAM 2026' uploaded! *** New state-of-the-art Auditorium images added to campus life *** Winner of Zonal Sports Championship 2025 Gallery is Live ***
+        </div>
+    </div>
+
+    <section class="relative h-[300px] flex items-center justify-center bg-slate-900">
+        <img src="https://wallpapers.com/images/hd/fade-4k-background-xk7vnbzx7wca3bym.jpg" class="absolute inset-0 w-full h-full object-cover opacity-30" alt="Gallery Banner">
+        <div class="relative z-10 text-center text-white px-4">
+            <h1 class="heading-font text-5xl md:text-7xl font-bold mb-4 uppercase" data-aos="zoom-in">Campus <span class="text-[#FFD700]">Glimpses</span></h1>
+            <div class="h-1.5 w-24 bg-red-700 mx-auto rounded-full"></div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-white sticky top-[108px] z-40 border-b">
+        <div class="max-w-7xl mx-auto px-4 flex flex-wrap justify-center gap-4">
+            <button class="filter-btn active px-8 py-2 rounded-full border-2 border-gray-200 font-bold uppercase text-xs tracking-widest transition-all">All Photos</button>
+            <button class="filter-btn px-8 py-2 rounded-full border-2 border-gray-200 font-bold uppercase text-xs tracking-widest transition-all hover:border-blue-900">Campus</button>
+            <button class="filter-btn px-8 py-2 rounded-full border-2 border-gray-200 font-bold uppercase text-xs tracking-widest transition-all hover:border-blue-900">Events</button>
+            <button class="filter-btn px-8 py-2 rounded-full border-2 border-gray-200 font-bold uppercase text-xs tracking-widest transition-all hover:border-blue-900">Laboratories</button>
+            <button class="filter-btn px-8 py-2 rounded-full border-2 border-gray-200 font-bold uppercase text-xs tracking-widest transition-all hover:border-blue-900">Sports</button>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <div class="gallery-item shadow-xl" data-aos="fade-up">
+                    <img src="https://wallpaperaccess.com/full/1883865.jpg" class="w-full h-80 object-cover" alt="Main Building">
+                    <div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-8 text-white">
+                        <h4 class="text-xl font-bold uppercase">Main Academic Block</h4>
+                        <p class="text-xs text-yellow-400 font-bold uppercase tracking-widest">Campus Infrastructure</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item shadow-xl" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=800" class="w-full h-80 object-cover" alt="Computer Lab">
+                    <div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-8 text-white">
+                        <h4 class="text-xl font-bold uppercase">Advanced IT Lab</h4>
+                        <p class="text-xs text-yellow-400 font-bold uppercase tracking-widest">Academics</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item shadow-xl" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?q=80&w=800" class="w-full h-80 object-cover" alt="Convocation">
+                    <div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-8 text-white">
+                        <h4 class="text-xl font-bold uppercase">Convocation Ceremony</h4>
+                        <p class="text-xs text-yellow-400 font-bold uppercase tracking-widest">Annual Events</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item shadow-xl" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=800" class="w-full h-80 object-cover" alt="Auditorium">
+                    <div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-8 text-white">
+                        <h4 class="text-xl font-bold uppercase">Open Air Theatre</h4>
+                        <p class="text-xs text-yellow-400 font-bold uppercase tracking-widest">Campus Life</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item shadow-xl" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=800" class="w-full h-80 object-cover" alt="Workshop">
+                    <div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-8 text-white">
+                        <h4 class="text-xl font-bold uppercase">Mechanical Workshop</h4>
+                        <p class="text-xs text-yellow-400 font-bold uppercase tracking-widest">Research</p>
+                    </div>
+                </div>
+
+                <div class="gallery-item shadow-xl" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?q=80&w=800" class="w-full h-80 object-cover" alt="Library">
+                    <div class="gallery-overlay absolute inset-0 flex flex-col justify-end p-8 text-white">
+                        <h4 class="text-xl font-bold uppercase">Central Library</h4>
+                        <p class="text-xs text-yellow-400 font-bold uppercase tracking-widest">Digital Resources</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-[#003366] text-white">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col lg:flex-row items-center gap-16">
+            <div class="lg:w-1/2" data-aos="fade-right">
+                <h2 class="heading-font text-4xl font-bold mb-6 italic underline decoration-yellow-500 underline-offset-8">Take a Virtual Tour</h2>
+                <p class="text-lg opacity-80 mb-8 leading-relaxed font-light">
+                    Cant visit us physically? No problem. Experience our sprawling 50-acre lush green campus through our high-definition drone tour. Glimpse into the labs, hostels, and sports complex from the comfort of your home.
+                </p>
+                <button class="bg-[#FFD700] text-[#003366] px-10 py-4 rounded-xl font-black uppercase shadow-2xl hover:scale-105 transition-all">
+                    <i class="fas fa-play-circle mr-2"></i> Watch Full Tour
+                </button>
+            </div>
+            <div class="lg:w-1/2 relative" data-aos="fade-left">
+                <div class="rounded-3xl overflow-hidden shadow-2xl border-8 border-white/10 group cursor-pointer">
+                    <img src="https://tse2.mm.bing.net/th/id/OIP.c27MV1QxE3PLJMdEL_3gvgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" class="w-full h-[400px] object-cover group-hover:scale-110 transition-all" alt="Drone Tour Preview">
+                    <div class="absolute inset-0 flex items-center justify-center bg-black/40 group-hover:bg-black/20 transition-all">
+                        <i class="fas fa-play text-7xl text-white opacity-80 group-hover:opacity-100 animate-pulse"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-300 pt-20 pb-10 border-t-8 border-[#FFD700]">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-12 border-b border-gray-800 pb-16">
+            <div>
+                <h4 class="text-white font-bold text-xl mb-6 italic underline border-gold uppercase">Saraswati Campus</h4>
+                <p class="text-sm leading-loose">Established in 1990, Saraswati Institute is a premier institute for quality technical education in Central India.</p>
+                <div class="flex gap-4 mt-6">
+                    <a href="#" class="text-2xl hover:text-white transition-all"><i class="fab fa-facebook-square"></i></a>
+                    <a href="#" class="text-2xl hover:text-white transition-all"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-2xl hover:text-white transition-all"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase">Academics</h4>
+                <ul class="space-y-3 text-sm font-bold uppercase tracking-widest text-[10px]">
+                    <li><a href="departments.html" class="hover:text-[#FFD700] transition-all">Engineering</a></li>
+                    <li><a href="departments.html" class="hover:text-[#FFD700] transition-all">Business School</a></li>
+                    <li><a href="gallery.html" class="hover:text-[#FFD700] transition-all">Campus Gallery</a></li>
+                    <li><a href="#" class="hover:text-[#FFD700] transition-all">E-Library portal</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase">Quick Links</h4>
+                <ul class="space-y-3 text-sm font-bold uppercase tracking-widest text-[10px]">
+                    <li><a href="index.html" class="hover:text-[#FFD700] transition-all">Home</a></li>
+                    <li><a href="about.html" class="hover:text-[#FFD700] transition-all">About Us</a></li>
+                    <li><a href="placements.html" class="hover:text-[#FFD700] transition-all">Placements</a></li>
+                    <li><a href="contact.html" class="hover:text-[#FFD700] transition-all">Contact</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase text-[#FFD700]">Reach Us</h4>
+                <p class="text-sm"><i class="fas fa-map-marker-alt mr-2 text-[#FFD700]"></i> Bypass Road, Gwalior, MP - 474001</p>
+                <p class="text-sm mt-4"><i class="fas fa-phone mr-2 text-[#FFD700]"></i> +91 751 1234567</p>
+                <p class="text-sm mt-4"><i class="fas fa-envelope mr-2 text-[#FFD700]"></i> info@saraswati.edu.in</p>
+            </div>
+        </div>
+        <div class="text-center mt-10 text-xs font-bold tracking-widest text-gray-600 uppercase">
+            &copy; 2026 SARASWATI INSTITUTE OF TECHNOLOGY. DESIGNED BY JAGMOHAN.
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+
+        // Simple Filter Logic Placeholder
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelector('.filter-btn.active').classList.remove('active');
+                btn.classList.add('active');
+            });
+        });
+    </script>
+</body>
+</html>

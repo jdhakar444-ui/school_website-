@@ -1,0 +1,11 @@
+.about-hero {
+    background-color: #687d0b; /* Aapka green color */
+    padding: 70px 0 90px 0; /* Upar aur neeche thodi jagah */
+    
+    /* Ye do lines magic karti hain! Neeche ke left aur right kone ko round kar deti hain */
+    border-bottom-left-radius: 50% 30px; 
+    border-bottom-right-radius: 50% 30px;
+    
+    margin-bottom: 30px; /* Curve ke theek neeche thoda gap dene ke liye */
+}
+

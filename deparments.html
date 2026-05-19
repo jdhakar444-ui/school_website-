@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academic Departments | Saraswati Institute of Technology</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-blue: #003366;
+            --accent-gold: #FFD700;
+            --deep-red: #8B0000;
+        }
+        body { font-family: 'Roboto', sans-serif; overflow-x: hidden; background-color: #fcfcfc; }
+        .heading-font { font-family: 'Merriweather', serif; }
+        
+        /* Navbar Fix */
+        .z-nav { z-index: 9999 !important; }
+
+        /* Course Card Hover */
+        .course-card {
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            border-top: 8px solid var(--primary-blue);
+        }
+        .course-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+            border-top-color: var(--deep-red);
+        }
+
+        /* Glass Overlay for Department Header */
+        .dept-overlay {
+            background: linear-gradient(to right, rgba(0,51,102,0.95), rgba(0,51,102,0.7));
+        }
+
+        /* News Ticker */
+        .news-ticker { background: #8B0000; color: white; padding: 10px 0; overflow: hidden; }
+        .ticker-text { display: inline-block; white-space: nowrap; animation: ticker 25s linear infinite; }
+        @keyframes ticker { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="bg-gray-100 py-2 border-b border-gray-200 hidden md:block">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center text-sm font-medium text-blue-900 uppercase tracking-tighter">
+            <div class="flex gap-6">
+                <span><i class="fas fa-phone-alt mr-2"></i> +91 98765 43210</span>
+                <span><i class="fas fa-envelope mr-2"></i> academics@saraswati.edu.in</span>
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:underline">Syllabus</a>
+                <a href="#" class="hover:underline">Time Table</a>
+                <a href="#" class="hover:underline">E-Learning</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bg-white sticky top-0 z-nav shadow-md">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center py-4">
+            <div class="flex items-center gap-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/2602/2602414.png" alt="Logo" class="h-16 w-16">
+                <div>
+                    <h1 class="heading-font text-2xl md:text-3xl font-bold text-[#003366] leading-none uppercase">Saraswati Institute</h1>
+                    <p class="text-xs tracking-[0.2em] font-bold text-gray-500 mt-1 uppercase">Approved by AICTE & UGC | Accredited Grade 'A'</p>
+                </div>
+            </div>
+            <div class="hidden lg:flex items-center gap-8 font-bold text-gray-700 uppercase text-sm">
+                <a href="index.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">Home</a>
+                <a href="about.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">About Us</a>
+                <a href="departments.html" class="text-blue-800 border-b-2 border-[#FFD700] pb-1 transition-all">Departments</a>
+                <a href="placements.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">Placements</a>
+                <a href="gallery.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">Gallery</a>
+                <button class="bg-[#8B0000] text-white px-6 py-2 rounded shadow-lg hover:bg-red-700 transition-all">Admission 2026</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="news-ticker">
+        <div class="ticker-text font-bold">
+            *** New IoT & Robotics Lab Inaugurated by ISRO Scientists *** Campus Recruitment Drive for B.Tech CSE starts from 1st April *** Free Soft Skills Training for Final Year Students ***
+        </div>
+    </div>
+
+    <section class="relative h-[400px] flex items-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?q=80&w=2000" class="absolute inset-0 w-full h-full object-cover" alt="Departments Banner">
+        <div class="absolute inset-0 dept-overlay"></div>
+        <div class="max-w-7xl mx-auto px-4 relative z-10 text-white">
+            <h1 class="heading-font text-5xl md:text-7xl font-bold mb-4 uppercase tracking-tighter" data-aos="fade-right">Academic <span class="text-[#FFD700]">Divisions</span></h1>
+            <p class="text-xl max-w-2xl opacity-90 leading-relaxed font-light" data-aos="fade-up" data-aos-delay="200">
+                Explore our industry-aligned departments where innovation meets excellence. We offer a diverse range of UG and PG programs.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-20" data-aos="fade-up">
+                <h2 class="heading-font text-4xl font-bold text-[#003366] uppercase">Departments <span class="text-[#8B0000]">& Programs</span></h2>
+                <div class="h-1.5 w-24 bg-[#FFD700] mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden course-card border border-gray-100" data-aos="zoom-in">
+                    <div class="h-56 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800" class="w-full h-full object-cover" alt="CSE">
+                        <div class="absolute top-4 right-4 bg-red-700 text-white px-3 py-1 text-[10px] font-bold uppercase rounded-full">Top Ranked</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-[#003366] mb-4">Computer Science & Engg.</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">Hamara CSE department AI, Machine Learning aur Data Science ke advanced curriculum ke liye jana jata hai.</p>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-microchip text-red-700"></i> AI & Robotics Lab</div>
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-shield-alt text-red-700"></i> Cyber Security Cell</div>
+                        </div>
+                        <a href="#" class="block text-center py-3 bg-[#003366] text-white font-bold rounded-lg hover:bg-[#8B0000] transition-colors">Course Details</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden course-card border border-gray-100" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="h-56 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?w=800" class="w-full h-full object-cover" alt="Mechanical">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-[#003366] mb-4">Mechanical Engineering</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">Design, Thermodynamics aur Manufacturing units mein hands-on practical training di jati hai.</p>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-cogs text-red-700"></i> CNC Workshop</div>
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-car-side text-red-700"></i> Automobile Design</div>
+                        </div>
+                        <a href="#" class="block text-center py-3 bg-[#003366] text-white font-bold rounded-lg hover:bg-[#8B0000] transition-colors">Course Details</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden course-card border border-gray-100" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="h-56 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800" class="w-full h-full object-cover" alt="MBA">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-[#003366] mb-4">School of Management</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">Marketing, Finance aur HR mein dual specialization jo aapko future corporate leader banati hai.</p>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-chart-line text-red-700"></i> Business Analytics</div>
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-users text-red-700"></i> Leadership Program</div>
+                        </div>
+                        <a href="#" class="block text-center py-3 bg-[#003366] text-white font-bold rounded-lg hover:bg-[#8B0000] transition-colors">Course Details</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden course-card border border-gray-100" data-aos="zoom-in">
+                    <div class="h-56 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?w=800" class="w-full h-full object-cover" alt="Civil">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-[#003366] mb-4">Civil Engineering</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">Smart City planning aur Sustainable Architecture ke modern tools par focus.</p>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-hard-hat text-red-700"></i> Structural Analysis Lab</div>
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-drafting-table text-red-700"></i> AutoCAD Studio</div>
+                        </div>
+                        <a href="#" class="block text-center py-3 bg-[#003366] text-white font-bold rounded-lg hover:bg-[#8B0000] transition-colors">Course Details</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden course-card border border-gray-100" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="h-56 relative overflow-hidden">
+                        <img src="https://png.pngtree.com/thumb_back/fh260/background/20230701/pngtree-3d-rendering-of-medication-in-green-and-white-capsules-image_3700981.jpg" class="w-full h-full object-cover" alt="Pharmacy">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-[#003366] mb-4">Pharmacy & Biotech</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">Pharmaceutical science mein research aur clinical exposure ke liye state-of-the-art labs.</p>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-microscope text-red-700"></i> Clinical Research</div>
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-pills text-red-700"></i> Drug Formulation</div>
+                        </div>
+                        <a href="#" class="block text-center py-3 bg-[#003366] text-white font-bold rounded-lg hover:bg-[#8B0000] transition-colors">Course Details</a>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-xl overflow-hidden course-card border border-gray-100" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="h-56 relative overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800" class="w-full h-full object-cover" alt="Electrical">
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold text-[#003366] mb-4">Electrical (EEE)</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">Power systems, Smart Grids aur Renewable energy solutions par practical shiksha.</p>
+                        <div class="space-y-3 mb-8">
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-bolt text-red-700"></i> Power System Lab</div>
+                            <div class="flex items-center gap-3 text-xs font-bold text-gray-500 uppercase"><i class="fas fa-solar-panel text-red-700"></i> Energy Research</div>
+                        </div>
+                        <a href="#" class="block text-center py-3 bg-[#003366] text-white font-bold rounded-lg hover:bg-[#8B0000] transition-colors">Course Details</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gray-50 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <h2 class="heading-font text-4xl font-bold text-[#003366] mb-8">Research & <span class="text-[#8B0000]">Development</span></h2>
+                <p class="text-gray-600 text-lg leading-relaxed mb-8 font-medium">
+                    Hamara institute innovation aur patents mein Central India mein number 1 hai. Humne industry partners ke saath milkar kai research projects poore kiye hain.
+                </p>
+                <div class="space-y-6">
+                    <div class="flex items-start gap-5">
+                        <div class="w-12 h-12 bg-white rounded-xl shadow flex items-center justify-center text-[#8B0000] font-bold">01</div>
+                        <div><h4 class="font-bold text-[#003366] mb-1 uppercase">Patent Support</h4><p class="text-xs text-gray-500">Students ko research paper aur patent filing mein financial support.</p></div>
+                    </div>
+                    <div class="flex items-start gap-5">
+                        <div class="w-12 h-12 bg-white rounded-xl shadow flex items-center justify-center text-[#8B0000] font-bold">02</div>
+                        <div><h4 class="font-bold text-[#003366] mb-1 uppercase">Incubation Center</h4><p class="text-xs text-gray-500">Startups ke liye office space aur mentoring bilkul free.</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <div class="rounded-3xl overflow-hidden shadow-2xl border-8 border-white">
+                    <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?w=800" class="w-full h-full object-cover" alt="Research Lab">
+                </div>
+                <div class="absolute -bottom-6 -right-6 bg-[#FFD700] p-8 rounded-2xl shadow-xl font-bold text-[#003366]">
+                    <p class="text-3xl font-black">50+</p>
+                    <p class="text-xs uppercase tracking-widest">Patents Filed</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gradient-to-r from-[#003366] to-[#001f3f] text-white">
+        <div class="max-w-4xl mx-auto px-4 text-center" data-aos="zoom-in">
+            <h2 class="heading-font text-4xl font-bold mb-6">Ready to Shape Your Future?</h2>
+            <p class="text-xl opacity-80 mb-10">B.Tech, MBA aur Pharmacy mein seats tezi se bhar rahi hain. Aaj hi apply karein aur hamare successful alumni ka hissa banein.</p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <button class="bg-[#FFD700] text-[#003366] px-10 py-4 rounded-xl font-bold uppercase shadow-xl hover:scale-105 transition-all">Apply Online</button>
+                <button class="bg-transparent border-2 border-white px-10 py-4 rounded-xl font-bold uppercase hover:bg-white hover:text-[#003366] transition-all">Download Brochure</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-300 pt-20 pb-10 border-t-8 border-[#FFD700]">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-12 border-b border-gray-800 pb-16">
+            <div>
+                <h4 class="text-white font-bold text-xl mb-6 italic underline border-gold uppercase">Saraswati Campus</h4>
+                <p class="text-sm leading-loose">Established in 1990, Saraswati Institute is a premier institute for quality technical education in Central India.</p>
+                <div class="flex gap-4 mt-6">
+                    <a href="#" class="text-2xl hover:text-white transition-all"><i class="fab fa-facebook-square"></i></a>
+                    <a href="#" class="text-2xl hover:text-white transition-all"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-2xl hover:text-white transition-all"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase">Academics</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="departments.html" class="hover:text-[#FFD700] transition-all">Engineering</a></li>
+                    <li><a href="departments.html" class="hover:text-[#FFD700] transition-all">Business School</a></li>
+                    <li><a href="departments.html" class="hover:text-[#FFD700] transition-all">Medical & Pharmacy</a></li>
+                    <li><a href="#" class="hover:text-[#FFD700] transition-all">Library portal</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase">Admissions</h4>
+                <ul class="space-y-3 text-sm">
+                    <li><a href="#" class="hover:text-[#FFD700] transition-all">How to Apply</a></li>
+                    <li><a href="#" class="hover:text-[#FFD700] transition-all">Fee Structure</a></li>
+                    <li><a href="#" class="hover:text-[#FFD700] transition-all">Scholarships</a></li>
+                    <li><a href="#" class="hover:text-[#FFD700] transition-all">Course Eligibility</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase text-[#FFD700]">Reach Us</h4>
+                <p class="text-sm"><i class="fas fa-map-marker-alt mr-2 text-[#FFD700]"></i> Bypass Road, Gwalior, MP - 474001</p>
+                <p class="text-sm mt-4"><i class="fas fa-phone mr-2 text-[#FFD700]"></i> +91 751 1234567</p>
+                <p class="text-sm mt-4"><i class="fas fa-envelope mr-2 text-[#FFD700]"></i> info@saraswati.edu.in</p>
+            </div>
+        </div>
+        <div class="text-center mt-10 text-xs font-bold tracking-widest text-gray-500 uppercase">
+            &copy; 2026 SARASWATI INSTITUTE OF TECHNOLOGY. DESIGNED BY JAGMOHAN.
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+</body>
+</html>

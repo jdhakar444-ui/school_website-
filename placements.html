@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Placement Records | Saraswati Institute of Technology</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-blue: #003366;
+            --accent-gold: #FFD700;
+            --deep-red: #8B0000;
+        }
+        body { font-family: 'Roboto', sans-serif; overflow-x: hidden; background-color: #ffffff; }
+        .heading-font { font-family: 'Merriweather', serif; }
+        
+        .z-nav { z-index: 9999 !important; }
+
+        /* Counter Box Animation */
+        .stat-card {
+            background: linear-gradient(145deg, #ffffff, #f0f4f8);
+            border-bottom: 5px solid var(--primary-blue);
+            transition: all 0.4s ease;
+        }
+        .stat-card:hover {
+            transform: translateY(-10px);
+            border-bottom-color: var(--deep-red);
+        }
+
+        /* Recruiter Logo Slider Effect */
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .logo-slider {
+            display: flex;
+            width: calc(250px * 10);
+            animation: scroll 20s linear infinite;
+        }
+
+        /* News Ticker */
+        .news-ticker { background: #8B0000; color: white; padding: 10px 0; overflow: hidden; }
+        .ticker-text { display: inline-block; white-space: nowrap; animation: ticker 25s linear infinite; }
+        @keyframes ticker { 0% { transform: translateX(100%); } 100% { transform: translateX(-100%); } }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <div class="bg-gray-100 py-2 border-b border-gray-200 hidden md:block uppercase text-[10px] font-black tracking-widest">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center text-blue-900">
+            <div class="flex gap-6">
+                <span><i class="fas fa-chart-line text-red-700 mr-2"></i> Highest Package: 45 LPA</span>
+                <span><i class="fas fa-users text-red-700 mr-2"></i> 500+ Hiring Partners</span>
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:underline">Placement Policy</a>
+                <a href="#" class="hover:underline">Training Cell</a>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bg-white sticky top-0 z-nav shadow-md">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center py-4">
+            <div class="flex items-center gap-4">
+                <img src="https://cdn-icons-png.flaticon.com/512/2602/2602414.png" alt="Logo" class="h-16 w-16">
+                <div>
+                    <h1 class="heading-font text-2xl md:text-3xl font-bold text-[#003366] leading-none uppercase">Saraswati Institute</h1>
+                    <p class="text-xs tracking-[0.2em] font-bold text-gray-500 mt-1 uppercase text-nowrap">Approved by AICTE & UGC | Accredited Grade 'A'</p>
+                </div>
+            </div>
+            <div class="hidden lg:flex items-center gap-8 font-bold text-gray-700 uppercase text-sm">
+                <a href="index.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">Home</a>
+                <a href="about.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">About Us</a>
+                <a href="deparments.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">Departments</a>
+                <a href="placements.html" class="text-blue-800 border-b-2 border-[#FFD700] pb-1 transition-all">Placements</a>
+                <a href="gallery.html" class="hover:text-blue-800 border-b-2 border-transparent hover:border-[#FFD700] pb-1 transition-all">Gallery</a>
+                <button class="bg-[#8B0000] text-white px-6 py-2 rounded shadow-lg hover:bg-red-700 transition-all">Apply Now</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="news-ticker">
+        <div class="ticker-text font-bold uppercase tracking-widest">
+            *** Congratulations! 15 Students Placed in Amazon at 28 LPA Package *** Microsoft Campus Drive scheduled for Final Year Students next week *** Placement Registration for 2027 Batch Starts Now ***
+        </div>
+    </div>
+
+    <section class="relative h-[450px] flex items-center justify-center overflow-hidden bg-slate-900">
+        <img src="https://cdn.vectorstock.com/i/500p/30/23/yellow-and-black-background-with-text-placement-vector-34123023.jpg" class="absolute inset-0 w-full h-full object-cover opacity-40" alt="Placement Banner">
+        <div class="relative z-10 text-center text-white px-4">
+            <h1 class="heading-font text-5xl md:text-7xl font-bold mb-6" data-aos="fade-down">Placements <span class="text-[#FFD700]">Report</span></h1>
+            <p class="text-xl max-w-3xl mx-auto opacity-90 leading-relaxed font-light uppercase tracking-widest" data-aos="fade-up" data-aos-delay="200">
+                Hamare Students Aaj Duniya Ki Sabse Badi Companies Mein Lead Kar Rahe Hain.
+            </p>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 lg:grid-cols-4 gap-8">
+            <div class="p-10 stat-card rounded-2xl text-center" data-aos="zoom-in">
+                <i class="fas fa-briefcase text-4xl text-[#8B0000] mb-4"></i>
+                <h3 class="text-4xl font-black text-[#003366]">45 LPA</h3>
+                <p class="text-xs uppercase font-bold text-gray-500 mt-2 tracking-widest">Highest Package</p>
+            </div>
+            <div class="p-10 stat-card rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="100">
+                <i class="fas fa-hand-holding-usd text-4xl text-[#8B0000] mb-4"></i>
+                <h3 class="text-4xl font-black text-[#003366]">6.5 LPA</h3>
+                <p class="text-xs uppercase font-bold text-gray-500 mt-2 tracking-widest">Average Package</p>
+            </div>
+            <div class="p-10 stat-card rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="200">
+                <i class="fas fa-building text-4xl text-[#8B0000] mb-4"></i>
+                <h3 class="text-4xl font-black text-[#003366]">500+</h3>
+                <p class="text-xs uppercase font-bold text-gray-500 mt-2 tracking-widest">Hiring Companies</p>
+            </div>
+            <div class="p-10 stat-card rounded-2xl text-center" data-aos="zoom-in" data-aos-delay="300">
+                <i class="fas fa-user-check text-4xl text-[#8B0000] mb-4"></i>
+                <h3 class="text-4xl font-black text-[#003366]">95%+</h3>
+                <p class="text-xs uppercase font-bold text-gray-500 mt-2 tracking-widest">Placement Record</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50 border-y border-gray-200 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 text-center mb-12">
+            <h2 class="heading-font text-3xl font-bold text-[#003366] uppercase">Our Elite <span class="text-[#8B0000]">Recruiters</span></h2>
+        </div>
+        <div class="logo-slider">
+            <div class="flex items-center justify-center gap-20 px-10">
+                <i class="fab fa-google text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all"></i>
+                <i class="fab fa-amazon text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all"></i>
+                <i class="fab fa-microsoft text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all"></i>
+                <i class="fab fa-apple text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all"></i>
+                <i class="fab fa-facebook text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all"></i>
+                <i class="fab fa-tcs text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all font-black uppercase">TCS</i>
+                <i class="fab fa-infosys text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all font-black uppercase">Infosys</i>
+                <i class="fab fa-accenture text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all font-black uppercase">Wipro</i>
+            </div>
+            <div class="flex items-center justify-center gap-20 px-10">
+                <i class="fab fa-google text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all"></i>
+                <i class="fab fa-amazon text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all"></i>
+                <i class="fab fa-microsoft text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all"></i>
+                <i class="fab fa-apple text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all"></i>
+                <i class="fab fa-facebook text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all"></i>
+                <i class="fab fa-tcs text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all font-black uppercase">TCS</i>
+                <i class="fab fa-infosys text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all font-black uppercase">Infosys</i>
+                <i class="fab fa-accenture text-6xl text-gray-400 grayscale hover:grayscale-0 transition-all font-black uppercase">Wipro</i>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16" data-aos="fade-up">
+                <h2 class="heading-font text-4xl font-bold text-[#003366] uppercase">Our Placement <span class="text-[#8B0000]">Heroes</span></h2>
+                <div class="h-1.5 w-20 bg-[#FFD700] mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-10">
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-xl text-center" data-aos="zoom-in">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=200" class="w-24 h-24 rounded-full mx-auto border-4 border-yellow-500 mb-6 object-cover" alt="Student">
+                    <h4 class="font-bold text-xl text-[#003366]">Rahul Deshmukh</h4>
+                    <p class="text-xs font-bold text-red-700 uppercase mb-4 tracking-widest">Placed in Google</p>
+                    <p class="text-sm text-gray-500 italic leading-relaxed">"Saraswati Institute ke T&P cell ne mujhe base level se crack karne tak train kiya. Aaj main apne sapne ko ji raha hoon."</p>
+                    <div class="mt-6 font-black text-2xl text-[#003366]">28 LPA</div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-xl text-center" data-aos="zoom-in" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200" class="w-24 h-24 rounded-full mx-auto border-4 border-yellow-500 mb-6 object-cover" alt="Student">
+                    <h4 class="font-bold text-xl text-[#003366]">Sneha Kapoor</h4>
+                    <p class="text-xs font-bold text-red-700 uppercase mb-4 tracking-widest">Placed in Microsoft</p>
+                    <p class="text-sm text-gray-500 italic leading-relaxed">"Practical approach aur industry experts ki mentoring ne mujhe Microsoft crack karne mein help ki. It was a great journey!"</p>
+                    <div class="mt-6 font-black text-2xl text-[#003366]">32 LPA</div>
+                </div>
+
+                <div class="bg-white p-8 rounded-3xl border border-gray-100 shadow-xl text-center" data-aos="zoom-in" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=200" class="w-24 h-24 rounded-full mx-auto border-4 border-yellow-500 mb-6 object-cover" alt="Student">
+                    <h4 class="font-bold text-xl text-[#003366]">Aman Verma</h4>
+                    <p class="text-xs font-bold text-red-700 uppercase mb-4 tracking-widest">Placed in Amazon</p>
+                    <p class="text-sm text-gray-500 italic leading-relaxed">"Competitive environment aur 24/7 labs ki vajah se main coding mein best ban paya. Amazon mera dream tha aur wo poora hua."</p>
+                    <div class="mt-6 font-black text-2xl text-[#003366]">24 LPA</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-16 items-center">
+            <div data-aos="fade-right">
+                <h2 class="heading-font text-4xl font-bold text-[#003366] mb-8">Hamara Placement <span class="text-[#8B0000]">Process</span></h2>
+                <div class="space-y-8">
+                    <div class="flex gap-6 items-start">
+                        <div class="w-12 h-12 bg-[#8B0000] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0">01</div>
+                        <div><h4 class="font-bold text-[#003366] text-lg uppercase">Pre-Placement Training</h4><p class="text-sm text-gray-500">Aptitude, Coding aur Communication skills par focus 3rd year se hi.</p></div>
+                    </div>
+                    <div class="flex gap-6 items-start">
+                        <div class="w-12 h-12 bg-[#8B0000] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0">02</div>
+                        <div><h4 class="font-bold text-[#003366] text-lg uppercase">Mock Interviews</h4><p class="text-sm text-gray-500">Real industry experts ke saath mock HR aur Technical rounds.</p></div>
+                    </div>
+                    <div class="flex gap-6 items-start">
+                        <div class="w-12 h-12 bg-[#8B0000] text-white rounded-full flex items-center justify-center font-bold flex-shrink-0">03</div>
+                        <div><h4 class="font-bold text-[#003366] text-lg uppercase">Campus Drives</h4><p class="text-sm text-gray-500">Yearly 300+ companies hamare campus mein aati hain.</p></div>
+                    </div>
+                </div>
+            </div>
+            <div class="relative" data-aos="fade-left">
+                <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?q=80&w=1000" class="rounded-[3rem] shadow-2xl border-8 border-white" alt="Placement Cell">
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-300 pt-20 pb-10 border-t-8 border-[#FFD700]">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-12 border-b border-gray-800 pb-16">
+            <div>
+                <h4 class="text-white font-bold text-xl mb-6 italic underline border-gold uppercase tracking-tighter">Saraswati Campus</h4>
+                <p class="text-sm leading-loose">Established in 1990, Saraswati Institute is a premier institute for quality technical education in Central India.</p>
+                <div class="flex gap-4 mt-6">
+                    <a href="#" class="text-2xl hover:text-white transition-all"><i class="fab fa-facebook-square"></i></a>
+                    <a href="#" class="text-2xl hover:text-white transition-all"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-2xl hover:text-white transition-all"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase">Placement Support</h4>
+                <ul class="space-y-3 text-sm font-bold uppercase tracking-widest text-[10px]">
+                    <li><a href="#" class="hover:text-[#FFD700] transition-all">Placement Cell portal</a></li>
+                    <li><a href="#" class="hover:text-[#FFD700] transition-all">Placement Statistics</a></li>
+                    <li><a href="#" class="hover:text-[#FFD700] transition-all">Company List</a></li>
+                    <li><a href="#" class="hover:text-[#FFD700] transition-all">Mock Test Portal</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase">Navigation</h4>
+                <ul class="space-y-3 text-sm font-bold uppercase tracking-widest text-[10px]">
+                    <li><a href="index.html" class="hover:text-[#FFD700] transition-all">Home Page</a></li>
+                    <li><a href="about.html" class="hover:text-[#FFD700] transition-all">About Legacy</a></li>
+                    <li><a href="departments.html" class="hover:text-[#FFD700] transition-all">Academics</a></li>
+                    <li><a href="contact.html" class="hover:text-[#FFD700] transition-all">Contact Us</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-bold mb-6 uppercase text-[#FFD700]">Reach Us</h4>
+                <p class="text-sm"><i class="fas fa-map-marker-alt mr-2 text-[#FFD700]"></i> Bypass Road, Gwalior, MP - 474001</p>
+                <p class="text-sm mt-4"><i class="fas fa-phone mr-2 text-[#FFD700]"></i> +91 751 1234567</p>
+                <p class="text-sm mt-4"><i class="fas fa-envelope mr-2 text-[#FFD700]"></i> info@saraswati.edu.in</p>
+            </div>
+        </div>
+        <div class="text-center mt-10 text-xs font-bold tracking-widest text-gray-500 uppercase">
+            &copy; 2026 SARASWATI INSTITUTE OF TECHNOLOGY. DESIGNED BY JAGMOHAN.
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+        });
+    </script>
+</body>
+</html>
